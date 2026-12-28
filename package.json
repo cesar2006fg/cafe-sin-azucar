@@ -1,0 +1,7 @@
+{
+  "name": "cafe-sin-azucar",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.9" },
+  "scripts": { "start": "node --watch --env-file-if-exists=.env server.js" }
+}
